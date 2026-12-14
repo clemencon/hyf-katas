@@ -13,7 +13,10 @@ describe("sumTo", () => {
   test("returns 15 n = 5 (1 + 2 + 3 + 4 + 5)", () => {
     expect(sumTo(5)).toBe(15);
   });
-  
-  test.todo("returns 5050 for n = 100");
+
+  test("returns 5050 for n = 100", () => {
+    expect(sumTo(100)).toBe(5050);
+  });
+
   test.todo("returns 0 for n = 0");
 });
