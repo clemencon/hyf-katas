@@ -1,49 +1,20 @@
+const colors = [
+    'green',
+    'yellow',
+    'blue',
+    'orange',
+    'pink',
+];
 
-// let i = 0
-// i <= 100
-// i++
-
-// i = i + 1
-// i += 1
-// i++
-
-
-
-for (let i = 10; i < 20; i = i + 1) {
-    // Do something in the loop.
+for (let index = 0; index < colors.length; index++) {
+    const color = colors[index];
+    // console.log(color);
 }
 
-
-// Functions
-
-// Regular function:
-function hello(name) {
-    console.log('Hi, ' + name);
+for (const color of colors) {
+    // console.log(color);
 }
 
-hello('Julien');
+const printColor = (color) => console.log(color);
 
-// Anonymous function:
-const myFunction = function (name) {
-    console.log('Hi, ' + name);
-}
-
-myFunction('Leila');
-
-// Arrow function:
-const myArrowFunction = (name) => {
-    console.log('Hi, ' + name);
-}
-
-myArrowFunction('Marta');
-
-// Arrow function:
-const myShortFunction = (name) => console.log('Hi, ' + name)
-
-myShortFunction('Vivia');
-
-const testFunction = () => {
-    console.log('Hi who???');
-}
-
-testFunction();
+colors.forEach(printColor);
