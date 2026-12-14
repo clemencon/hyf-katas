@@ -18,5 +18,7 @@ describe("sumTo", () => {
     expect(sumTo(100)).toBe(5050);
   });
 
-  test.todo("returns 0 for n = 0");
+  test("returns 0 for n = 0", () => {
+    expect(sumTo(0)).toBe(0);
+  });
 });
