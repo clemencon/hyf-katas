@@ -21,6 +21,12 @@ describe("fizzbuzz", () => {
     expect(fizzbuzz(9)).toBe("Fizz");
   });
 
+  const arrowFunction = () => {
+    expect(true).toBe(true);
+  };
+
+  test('a string description', arrowFunction)
+
   test('returns "Buzz" for 10 (multiples of 5)', () => {
     expect(fizzbuzz(10)).toBe("Buzz");
   });
