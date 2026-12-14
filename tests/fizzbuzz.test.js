@@ -1,7 +1,10 @@
-// const { fizzbuzz } = require("../src/fizzbuzz");
+const { fizzbuzz } = require("../src/fizzbuzz");
 
 describe("fizzbuzz", () => {
-  test.todo('returns "1" for 1');
+  test('returns "1" for 1', () => {
+    expect(fizzbuzz(1)).toBe(1);
+  });
+  
   test.todo('returns "2" for 2');
   test.todo('returns "Fizz" for 3');
   test.todo('returns "Buzz" for 5');
