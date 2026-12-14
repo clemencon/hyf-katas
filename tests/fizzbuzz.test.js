@@ -11,7 +11,7 @@ describe("fizzbuzz", () => {
   });
 
   test.todo('returns "Fizz" for 3');
-  
+
   test.todo('returns "Buzz" for 5');
   test.todo('returns "Fizz" for 9 (multiples of 3)');
   test.todo('returns "Buzz" for 10 (multiples of 5)');
